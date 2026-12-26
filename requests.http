@@ -1,0 +1,36 @@
+@base = http://127.0.0.1:3000
+@id = 1
+
+### Create
+POST {{base}}/posts
+Content-Type: application/json
+
+{
+  "title": "My First Blog Post",
+  "content": "เรียนรู้ REST API",
+  "category": "Technology",
+  "tags": ["Tech", "Programming"]
+}
+
+### List
+GET {{base}}/posts
+
+### Search
+GET {{base}}/posts?term=tech
+
+### Read
+GET {{base}}/posts/{{id}}
+
+### Replace
+PUT {{base}}/posts/{{id}}
+Content-Type: application/json
+
+{
+  "title": "My Updated Blog Post",
+  "content": "ทดลองแก้ไขบทความ",
+  "category": "Technology",
+  "tags": ["API"]
+}
+
+### Delete
+DELETE {{base}}/posts/{{id}}

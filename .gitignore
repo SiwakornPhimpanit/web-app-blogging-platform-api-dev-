@@ -1,0 +1,7 @@
+data/*.db*
+node_modules/
+.env
+.vscode/    
+package-lock.json   
+
+package-lock.json
